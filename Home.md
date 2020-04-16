@@ -1,1 +1,1 @@
-Welcome to the CocosCreator_Tutorial wiki!
+Welcome to the CocosCreator_Tutorial wiki!   😄 
